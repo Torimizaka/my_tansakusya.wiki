@@ -2,9 +2,9 @@
 
 **探索者名前**/ふりがな<br>
 年齢：性別：職業<br>
-https://iachara.com/sns/********/view
+https://iachara.com/sns/******/view
 </div>
-<img src="https://user-images.githubusercontent.com/48352626/159954788-8697bc5b-773b-4c39-8f08-a8c334184ff2.png" height="400">
+<img src="https://github.com/Torimizaka/my_tansakusya/blob/main/tatie.png" height="400">
 
 # キャラシ
 <details><summary>ステータス</summary><div>
@@ -46,16 +46,20 @@ https://iachara.com/sns/********/view
 
 ```
 
-【メモ】
 
-```
-</div></details>
+<br>
+
+**※ここから下、他シナリオネタバレ情報あり※**<br>
+閲覧注意
+<br>
+
 
 <details><summary>メモ（ネタバレあり）</summary><div>
 
 ```
 
 【メモ】
+
 
 ```
 </div></details>
@@ -69,9 +73,52 @@ https://iachara.com/sns/********/view
 ```
 </div></details>
 
-# 差分
-<details><summary>表情差分</summary><div>
+<details><summary>後遺症</summary><div>
 
-<img src="https://user-images.githubusercontent.com/48352626/159955432-c3ac707c-49a0-4fa1-96c4-86b9495130b2.png" width="800">
+```
+
+ないよ
+
+```
+</div></details>
+
+<details><summary>アーティファクト</summary><div>
+
+```
+
+ないよ
+
+```
+</div></details>
+
+<details><summary>取得呪文</summary><div>
+
+ーーーーーーーーーーーー
+
+**呪文名**
+<br>
+基本ルルブ：＊ページ
+<br>
+| MP | SAN | ｱｲﾃﾑ |
+| ---- | ---- | ---- |
+| 0 | 0 | なし |
+
+```
+効果
+```
+ーーーーーーーーーーーー
+
+</div></details>
+
+# 差分
+<details><summary>差分画像</summary><div>
+
+<img src="https://github.com/Torimizaka/my_tansakusya/blob/main/tatia.png" width="800">
+
+</div></details>
+
+<details><summary>差分画像（ネタバレ含む）</summary><div>
+
+<img src="https://github.com/Torimizaka/my_tansakusya/blob/main/tatia.png" width="800">
 
 </div></details>
