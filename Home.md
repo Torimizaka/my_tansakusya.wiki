@@ -5,6 +5,6 @@
 <br>
 うちの連中リスト
 
-|  [探索者名前](https://github.com/Torimizaka/my_tansakusya/wiki/0temple)<br>職業<br><img src="https://user-images.githubusercontent.com/48352626/159938037-d6eed05d-e446-4b07-b3ec-eed0d58c4d74.png" width="100">  |  TH  |
+|  [毘佐美雄大](https://github.com/Torimizaka/my_tansakusya/wiki/0temple)<br>古物研究家<br><img src="https://object-storage.tyo1.conoha.io/v1/nc_5859d8b501e84608bec10e6fbff7d1ea/iachara/icon/1589976/16252070788579788.png" width="100">  |  TH  |
 | ---- | ---- |
 |  TD  |セル内で<br>改 |
