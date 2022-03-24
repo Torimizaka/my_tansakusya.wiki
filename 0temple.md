@@ -2,7 +2,7 @@
 
 **探索者名前**/ふりがな<br>
 年齢：性別：職業<br>
-https://iachara.com/sns/3239119/view
+https://iachara.com/sns/********/view
 </div>
 <img src="https://user-images.githubusercontent.com/48352626/159954788-8697bc5b-773b-4c39-8f08-a8c334184ff2.png" height="400">
 
