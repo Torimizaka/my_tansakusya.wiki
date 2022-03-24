@@ -72,6 +72,6 @@ https://iachara.com/sns/3239119/view
 # 差分
 <details><summary>表情差分</summary><div>
 
-<img src="https://あったら貼る.png" width="800">
+<img src="https://user-images.githubusercontent.com/48352626/159955432-c3ac707c-49a0-4fa1-96c4-86b9495130b2.png" width="800">
 
 </div></details>
