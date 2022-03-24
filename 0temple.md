@@ -1,6 +1,6 @@
 <div>
 
-**探索者名前**<br>
+**探索者名前**/ふりがな<br>
 年齢：性別：職業<br>
 https://iachara.com/sns/3239119/view
 </div>
