@@ -4,7 +4,7 @@
 年齢：性別：職業<br>
 https://iachara.com/sns/3239119/view
 </div>
-<img src="https://user-images.githubusercontent.com/48352626/159933865-8d3b4f71-18bf-47d3-b6e0-7e2c39c7d537.png" height="400">
+<img src="https://user-images.githubusercontent.com/48352626/159954788-8697bc5b-773b-4c39-8f08-a8c334184ff2.png" height="400">
 
 # キャラシ
 <details><summary>ステータス</summary><div>
@@ -72,6 +72,6 @@ https://iachara.com/sns/3239119/view
 # 差分
 <details><summary>表情差分</summary><div>
 
-<img src="https://user-images.githubusercontent.com/48352626/159935304-4bb64969-244b-4781-b44b-dcdfc87422cf.png" width="800">
+<img src="https://あったら貼る.png" width="800">
 
 </div></details>
