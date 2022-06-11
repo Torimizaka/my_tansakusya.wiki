@@ -5,9 +5,9 @@
 <br>
 うちの連中リスト
 
-Pagesをクリック
-↓
-Show 〇 more pages...をクリック
+Pagesをクリック<br>
+↓<br>
+Show 〇 more pages...をクリック<br>
 で一覧が出てきます
-
+<br>
 もう少し分かりやすいリンク一覧を作ってる（時期未定）
